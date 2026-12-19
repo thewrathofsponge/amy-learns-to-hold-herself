@@ -1,0 +1,13 @@
+# REAPER — backups & caches (regenerated locally)
+Backups/
+**/Backups/
+**/peaks/
+Peak files/
+*.reapeaks
+*.peak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+.*.sw?
